@@ -3,7 +3,7 @@ allowBuilds:
   unrs-resolver: true
 enablePrePostScripts: true
 minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.4.0'
+  - '@kitschpatrol/chagent@0.9.0'
 nodeLinker: hoisted
 peerDependencyRules:
   allowedVersions:
