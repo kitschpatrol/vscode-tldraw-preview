@@ -5,7 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.3] - 2026-12-02
+
+### Documentation
+
+- Link to the changelog from the README’s contributing section, document `chagent`, and remove the specific mention of AI-generated pull requests.
 
 ### Maintenance
 
@@ -15,6 +21,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Remove the `.claude` exemption from `clean-deep` cleanup.
 - Run dependency-update automation monthly instead of weekly and refresh CI and release actions, including the GitHub release action's v3 upgrade.
 - Make CI link checks skip loopback URLs and accept empty link sets.
+- Backfill the changelog, generate new entries with `chagent` during release version bumps, and upgrade the GitHub release-notes extraction action to v3.
+- Update pnpm to 12.25.1, `@kitschpatrol/shared-config` to 8.15, and `@vscode/vsce` to 4.1.1. Update `chagent` to 0.9, which includes a Windows command-injection fix, and grant it a temporary pnpm release-age exception.
+- Load Node.js types explicitly for contributor type checks, rely on shared defaults for the changelog and `chagent` lint exclusions, and narrow the ESLint 10 peer exception to `eslint-plugin-jsx-a11y` 6.
+- Set a consistent title for automated dependency-update pull requests, refresh the pinned actions for pnpm setup, metadata sync, and dependency updates, and update the GitHub release action to v3.0.5.
 
 ## [1.0.2] - 2026-10-06
 
@@ -62,7 +72,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Set up TypeScript builds, VS Code integration tests, cross-platform CI, shared linting, and VSIX packaging and release automation.
 
-[Unreleased]: https://github.com/kitschpatrol/vscode-tldraw-preview/compare/v1.0.2...HEAD
 [1.0.0]: https://github.com/kitschpatrol/vscode-tldraw-preview/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/vscode-tldraw-preview/compare/v1.0.0...v1.0.1
 [1.0.2]: https://github.com/kitschpatrol/vscode-tldraw-preview/compare/v1.0.1...v1.0.2
+[1.0.3]: https://github.com/kitschpatrol/vscode-tldraw-preview/compare/v1.0.2...v1.0.3
