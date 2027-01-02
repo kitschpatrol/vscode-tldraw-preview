@@ -3,5 +3,5 @@
 	"compilerOptions": {
 		"types": ["node"]
 	},
-	"exclude": ["**/dist/", "out-test", "test/fixtures/workspace/sample-dom.js"]
+	"exclude": ["**/dist/", "out-test"]
 }
